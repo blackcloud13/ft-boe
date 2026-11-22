@@ -1,0 +1,10 @@
+[project]
+name = "boe-policy-analyst"
+version = "0.1.0"
+description = "Fine-tuning project for analysing Bank of England monetary policy documents"
+requires-python = ">=3.10"
+dependencies = [
+    "certifi>=2026.11.20",
+    "huggingface-hub>=2.4.0",
+    "mlx-lm>=0.31.3",
+]

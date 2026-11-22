@@ -1,0 +1,23 @@
+boe-policy-analyst/
+│
+├── README.md
+├── pyproject.toml
+├── .gitignore
+│
+├── data/
+│   ├── raw/              # Downloaded MPC documents
+│   ├── processed/        # Cleaned text
+│   └── labelled/         # Fine-tuning examples
+│
+├── notebooks/            # Exploration and analysis
+│
+├── src/
+│   ├── collect/          # Download BoE documents
+│   ├── prepare/          # Extract and structure text
+│   ├── train/            # Fine-tuning scripts
+│   └── evaluate/         # Baseline and model comparisons
+│
+├── configs/              # Model/training settings
+├── tests/                # Automated tests
+├── experiments/          # Results and metrics
+└── docs/                 # Question bank and methodology
