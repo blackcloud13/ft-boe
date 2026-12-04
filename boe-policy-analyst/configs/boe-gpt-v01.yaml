@@ -1,0 +1,23 @@
+
+model: ./models/qwen3-4b-instruct-4bit
+data: ./data/labelled/boe-gpt-v01
+adapter_path: ./models/adapters/boe-gpt-v01
+
+train: true
+fine_tune_type: lora
+optimizer: adam
+
+seed: 42
+num_layers: 8
+batch_size: 1
+iters: 50
+learning_rate: 0.0001
+
+max_seq_length: 8192
+mask_prompt: true
+grad_checkpoint: true
+
+steps_per_report: 1
+steps_per_eval: 10
+val_batches: -1
+save_every: 10

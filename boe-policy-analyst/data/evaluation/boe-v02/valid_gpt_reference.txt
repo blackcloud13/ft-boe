@@ -1,0 +1,218 @@
+GPT reference answers | March 2020
+V02 | Independent reference response | 13 questions | Source: supplied MPC minutes
+
+Q1. What is the short- and medium-term outlook for UK inflation? What
+are the principal risks to that outlook?
+The near-term outlook is distinctly disinflationary. February CPI was 1.7%, and the MPC expected
+inflation below 1% in spring, principally because the collapse in oil prices would feed into fuel prices.
+The depreciation of sterling works in the opposite direction by raising import costs. Demand for
+social and delayable consumption, investment and exports is expected to contract sharply.
+Over the medium term the net effect is uncertain: weaker demand and unemployment reduce wage
+and pricing pressure, whereas disruption to production, supply chains and productive capacity may
+constrain supply. A persistent loss of capacity could make inflation recover even before output
+returns to its previous path. The duration of restrictions, success of support measures and
+expectations are therefore crucial. The report does not provide a precise medium-term inflation
+forecast. CPI measurement itself may become difficult as consumption patterns change. (Summary;
+paras 38–41, 63–65.)
+
+Q2. Without quoting specific numbers, explain the principal
+considerations influencing the MPC’s interest rate decision.
+The Committee faced a sudden collapse in activity combined with severe financial-market
+dysfunction. Restrictions reduced both the ability to produce and the willingness or ability to spend.
+Falling revenues threatened otherwise viable businesses, employment relationships and future
+productive capacity. Financial stress was amplifying the real shock through higher financing costs
+and impaired liquidity.
+The emergency decision therefore sought to ease borrowing costs, sustain credit and restore market
+functioning, complementing fiscal cashflow support. At the subsequent scheduled meeting the
+Committee judged that the measures already announced should be allowed to operate rather than
+immediately add further stimulus. The inflation outlook was below target in the near term, but the
+longer-term consequences of the shock were highly uncertain. The distinction is between
+responding urgently to a deterioration and monitoring the effectiveness of an already substantial
+response. (Paras 49–57, 61–73.)
+
+Q3. What criteria should be used to assess whether the MPC’s monetary
+policy actions have been successful?
+The ultimate criterion is a sustainable return of CPI inflation to the target, with expectations
+anchored, while supporting growth and employment subject to price stability. Immediate GDP
+recovery is not a sensible standalone test during mandatory closures.
+Intermediate tests include restoration of orderly gilt and funding markets, lower liquidity premia,
+pass-through of Bank Rate to actual lending rates and continued availability of credit to households
+and viable firms. Over time, assess business failures, unemployment duration, preservation of
+employment relationships and productive capacity against a credible no-support counterfactual.
+Falling gilt yields after purchases began are encouraging but cannot isolate the MPC’s effect from
+
+
+
+fiscal and international measures. The minutes report early evidence, not proof of ultimate success.
+(Paras 38–41, 47–57, 62, 69–72.)
+
+Q4. Through which channels are the MPC’s policy actions expected to
+affect the economy? What does the evidence suggest about the timing
+and strength of transmission?
+Bank Rate reductions lower financing costs and support cashflows and confidence. TFSME provides
+funding to lenders and incentives for SME lending, helping low policy rates pass through to
+borrowers. Asset purchases reduce liquidity premia and support market functioning, with lower
+benchmark yields potentially feeding through to private borrowing costs. Corporate purchases and
+the CCFF address corporate financing strains through different instruments.
+Market effects can be fast: gilt yields fell following the emergency meeting and purchases beginning
+on 20 March. Corporate purchases take longer to implement; lending pass-through must be
+monitored. Real spending effects are likely constrained while businesses are closed and households
+cannot consume certain services. Preserving firms and jobs can nevertheless improve the recovery
+after restrictions ease. The report supplies no universal numerical lag and the observed yield fall is
+not a controlled estimate of QE effectiveness. (Paras 47–56, 65, 70–71.)
+
+Q5. What are the principal economic and financial indicators used by the
+MPC in its assessment, and why are they relevant?
+Prioritise indicators that reveal the rapidly changing economy rather than lagged official releases.
+Flash output and expectations PMIs, footfall and flights reveal the immediate activity collapse;
+benefit claims and other early labour indicators signal employment losses. Agents’ contacts and
+business surveys help identify cashflow problems, closures and investment postponement.
+Financial indicators include gilt yields and liquidity, corporate spreads, equity prices, volatility, dollar
+funding and money-market spreads; together they distinguish market dysfunction from ordinary
+policy-rate expectations. Sterling and oil prices inform imported inflation, while CPI and inflation
+expectations inform the remit. Actual bank lending rates and credit availability test policy
+transmission. No single indicator identifies the size of the shock; official GDP and labour data are
+useful for later confirmation but initially lag events. (Paras 15–41, 63–65, 70–71.)
+
+Q6. What were the decisive factors behind the MPC’s policy decisions,
+rather than the available alternatives?
+On 19 March the Committee unanimously cut Bank Rate by 15 basis points to 0.1%, enlarged
+TFSME and authorised £200 billion of additional asset purchases to reach £645 billion,
+predominantly gilts with some investment-grade non-financial corporate bonds. Severe market
+dysfunction and a sharp tightening of financial conditions made waiting costly. The rate cut
+supported cashflows and confidence, TFSME supported pass-through, and purchases addressed
+liquidity and financing conditions.
+On 25 March it unanimously maintained Bank Rate and continued purchases. Cumulative easing of
+65 basis points, the funding scheme and purchases already underway meant there was no strong
+case for immediate additional changes. Gilt yields had fallen and further purchases remained
+possible. The hold was not a judgement that the crisis had ended. No dissenting policy preference
+
+
+
+should be invented. (Paras 49–57, 69–73.)
+
+Q7. Explain the distinction between first- and second-round inflationary
+effects in the context of this report. Why is this distinction important for
+monetary policy?
+First-round effects are the direct price consequences of shocks: cheaper oil reduces fuel prices,
+sterling depreciation raises import costs, and supply interruptions may increase prices of scarce
+goods. These can change headline inflation without implying persistent economy-wide inflation.
+Second-round effects arise when those changes influence wage bargaining, expectations and firms’
+subsequent price-setting. In this episode the collapse in demand and employment may instead
+generate persistent downward pressure on wages and prices; supply losses could offset it. These
+are analytical possibilities, not documented evidence of a wage-price spiral. Monetary policy should
+distinguish temporary relative-price changes from sustained departures from target, while
+recognising that weak demand and financial distress may cause permanent supply damage. (Paras
+38–41, 65; analytical inference.)
+
+Q8. Identify the principal economic shocks described in the report.
+Distinguish their effects on aggregate demand, aggregate supply, output
+and inflation.
+The pandemic is simultaneously a supply and demand shock. Workers unable to work, mandatory
+closures and disrupted supply chains reduce feasible production; for given demand this can raise
+prices in affected sectors. Social distancing, uncertainty, postponed investment and weaker exports
+reduce aggregate demand, lowering output and normally inflation. Essential spending rises
+temporarily but only partly offsets lost expenditure.
+Financial stress amplifies both: liquidity shortages and expensive credit reduce spending and can
+force otherwise viable firms to fail. Such failures, unemployment and scrapped capital may reduce
+future productive capacity. The oil-price fall lowers near-term CPI and may support real purchasing
+power, but restrictions limit the spending response. Output is therefore likely to fall sharply; the net
+inflation effect beyond the near-term oil impact is ambiguous. (Paras 4–24, 38–41, 63–65.)
+
+Q9. Explain the roles of the different monetary, fiscal and financial
+stability instruments discussed in the report. How do they complement
+or potentially conflict with one another?
+Bank Rate supports borrowing costs; TFSME reinforces lending pass-through; QE addresses gilt
+and corporate financing conditions. The FPC’s reduction of the countercyclical capital buffer
+releases regulatory headroom for bank lending, not a guarantee that banks will lend. The Treasury’s
+CCFF purchases short-term commercial paper of firms sound before the shock, freeing bank
+capacity for other borrowers. It is separate from the APF, although reserve-financed and taken into
+account by the MPC.
+Fiscal job retention, loan support and VAT deferral protect employment and cashflows more directly
+than rate cuts. Dollar swaps and the contingent term repo facility address funding liquidity. These
+tools complement one another by limiting avoidable failures and preserving transmission. Potential
+tensions include credit risk, support for nonviable firms and eventual inflationary pressure if demand
+
+
+
+support outlasts supply constraints; these are inferences, not observed outcomes. (Paras 42–48,
+54–57, 66–68.)
+
+Q10. What would likely have happened to the economy in the absence of
+the policy interventions described? Distinguish short-term and
+medium-term consequences.
+Without support, restrictions would still reduce output; monetary policy cannot eliminate the health
+shock. However, firms facing lost revenues would have less access to working capital, households
+would face greater income loss and distressed asset sales could further tighten financing conditions.
+Credit rationing, defaults and unemployment would likely amplify the initial contraction.
+In the medium term, avoidable failures could destroy firm-specific capital and employment matches,
+slowing recovery and reducing potential output. Weaker demand would tend to depress inflation, but
+reduced supply and currency depreciation could offset that effect. The counterfactual depends on
+which measures are removed: removing fiscal income support is different from removing market
+liquidity operations. The report provides no quantitative causal estimate or precise counterfactual
+forecast. (Paras 4–14, 47–57, 65–72; inference.)
+
+Q11. What are the strongest economic arguments for and against the
+policy decisions taken? Distinguish documented MPC views from your
+own analytical inferences.
+The documented case for intervention was the scale of the shock, tightening financial conditions and
+danger of permanent economic damage. Rapid purchases could restore market functioning; rate
+cuts and funding support could prevent an avoidable credit contraction. Fiscal measures
+complement these by reaching households and firms directly. The subsequent hold recognised that
+measures were already operating. Both decisions were unanimous.
+Analytically, the case against further or larger easing is that rate-sensitive spending cannot fully
+respond during closures, very low rates may strain lender margins, and liquidity support cannot
+make insolvent firms viable. Large purchases may complicate eventual exit and obscure price
+signals. These are potential limitations, not dissent recorded in the minutes. The balance favours
+preventing financial amplification while monitoring effectiveness and avoiding claims that monetary
+policy can reverse the health shock. (Paras 49–57, 69–73.)
+
+Q12. What new economic evidence would justify a change in the current
+monetary policy stance? Explain why each indicator would matter and
+the direction of the likely policy response.
+Renewed dysfunction in gilt or funding markets, widening liquidity premia or impaired credit
+availability would support additional targeted liquidity or purchases. Failure of lending rates to reflect
+Bank Rate would justify reviewing TFSME and transmission rather than automatically cutting rates
+again. Rising failures, unemployment and persistent demand weakness alongside falling inflation
+expectations would strengthen the case for further accommodation.
+Conversely, sustained recovery in activity, tightening labour markets and persistent above-target
+inflation expectations would eventually justify reducing accommodation, especially if demand
+recovered faster than supply. A temporary supply-related price rise alone would not establish that
+
+
+
+case. Track timely activity and employment indicators, bank lending, market liquidity, wages, CPI
+and expectations together. The report explicitly commits to monitoring pass-through and readiness
+to expand purchases, not a predetermined policy path. (Paras 63–72; conditional inference.)
+
+Q13. Assume that, immediately following the MPC meeting described in
+this report, there is a substantial and unexpected deterioration in the
+outlook for UK government finances. How might this affect government
+bond yields, sterling, inflation, economic growth, private sector
+investment and the appropriate stance of monetary policy? Distinguish
+between short- and medium-term effects. Explain how your assessment
+would depend on the underlying cause of the fiscal deterioration, and
+identify any additional information you would require to reach a more
+definitive conclusion.
+Assume the shock occurs after 25 March. The minutes do not establish a fiscal baseline or the
+cause of deterioration. If recession reduces tax receipts and raises benefits, borrowing rises but
+weaker demand and safe-asset demand may lower gilt yields; sterling could weaken, investment
+and growth fall, and inflation pressure generally ease. Temporary targeted fiscal support could
+instead preserve productive capacity and reduce the severity of recession, even as debt rises.
+If investors lose confidence in debt sustainability, gilt term and risk premia may rise despite weak
+activity. Sterling could depreciate, raising import prices, while higher benchmark yields and credit
+spreads depress private investment, consumption and output. In the medium term higher debt
+service or fiscal consolidation could further weaken demand; persistent currency weakness and
+damaged supply could offset disinflation. The MPC might provide liquidity to restore market
+functioning while choosing Bank Rate and purchases according to the inflation outlook, not to
+guarantee government financing. Demand-led deterioration may warrant easing; unanchored
+inflation expectations could constrain it.
+Required evidence includes deficit composition, debt maturity and indexation, financing needs,
+credible fiscal plans, nominal growth and interest-rate assumptions, gilt auction demand, yield
+decomposition, sterling, credit spreads and inflation expectations. The existing crisis and low Bank
+Rate matter, but no numerical prediction is defensible. (Paras 38–41, 49–57, 69–72; hypothetical
+analysis.)
+
+
+
+

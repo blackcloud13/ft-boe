@@ -1,0 +1,216 @@
+GPT reference answers | September 2022
+V02 | Independent reference response | 13 questions | Source: supplied MPC minutes
+
+Q1. What is the short- and medium-term outlook for UK inflation? What
+are the principal risks to that outlook?
+August CPI was 9.9%, down from July, with core CPI 6.3% and services inflation 5.9%. The Energy
+Price Guarantee was expected to bring the peak forward to October at just under 11%, with inflation
+above 10% for several months before falling. It caps unit prices, not every household’s total bill. The
+guarantee lowers near-term inflation relative to both no intervention at current gas prices and the
+August forecast, though by different amounts.
+Medium-term risks remain two-sided. Tight labour supply, stronger-than-expected pay and services
+inflation, sterling depreciation and fiscal support to demand may sustain inflation. The guarantee
+may reduce second-round effects and expectations, while easing supply bottlenecks, weakening
+activity and tighter monetary policy exert downward pressure. The forthcoming Growth Plan had not
+been assessed; a full updated forecast was due in November. (Paras 15, 22–30, 32–44.)
+
+Q2. Without quoting specific numbers, explain the principal
+considerations influencing the MPC’s interest rate decision.
+The principal concern was persistent domestic inflation, evidenced by strong wage growth, tight
+labour supply and elevated services prices. The energy shock had reduced real incomes, but
+government energy support would cushion household spending and lower the immediate inflation
+peak. This creates competing effects: reduced risk of second-round inflation but stronger demand
+relative to constrained supply.
+Activity was already weakening, and earlier tightening would increasingly affect borrowers. All
+members favoured tightening, but some prioritised acting quickly against persistence and others
+gave greater weight to weakening demand and potentially transitory services-price effects. The
+forthcoming fiscal announcement increased uncertainty, so the appropriate pace was not
+predetermined. Market expectations informed financial conditions but did not determine the decision.
+(Paras 17, 22–44.)
+
+Q3. What criteria should be used to assess whether the MPC’s monetary
+policy actions have been successful?
+Success means CPI returning sustainably to the target in the medium term and longer-term
+expectations remaining anchored, while avoiding unnecessary damage to output and employment.
+A fall in headline inflation caused mechanically by energy support or base effects is not sufficient
+evidence of monetary policy success.
+Monitor services inflation, wage growth relative to productivity and target-consistent rates,
+labour-market tightness, demand relative to supply and expectations. Check transmission through
+mortgage and business lending rates, refinancing and spending. Compare outcomes with a credible
+counterfactual accounting for energy and fiscal shocks, rather than attributing every change to Bank
+Rate. QT should proceed consistently with orderly markets and effective rate control. The minutes
+establish objectives and intermediate indicators, not a retrospective causal evaluation. (Paras 17,
+
+
+
+31–46, 54.)
+
+Q4. Through which channels are the MPC’s policy actions expected to
+affect the economy? What does the evidence suggest about the timing
+and strength of transmission?
+Higher Bank Rate and expected future rates raise market yields and retail lending rates, reducing
+interest-sensitive consumption and investment. Exchange-rate appreciation is a possible channel,
+not guaranteed: sterling had actually depreciated despite higher UK yields. QT can tighten
+longer-term financing conditions through portfolio balance and term premia.
+Paragraph 17 reports broadly full historical pre-crisis pass-through from risk-free rates to retail
+lending rates. However, a larger fixed-rate mortgage share delays cashflow effects for existing
+borrowers until refinancing, when rate jumps may be larger. Housing wealth gains may dampen the
+spending response. New borrowers face higher rates sooner; aggregate demand and inflation
+respond with uncertain lags. The report does not quantify a universal transmission lag. The planned
+short-term repo facility helps maintain rate control as reserves decline. (Paras 10–17, 45–54.)
+
+Q5. What are the principal economic and financial indicators used by the
+MPC in its assessment, and why are they relevant?
+Prioritise domestic persistence: services CPI, private regular pay, vacancies, unemployment and
+inactivity. Private regular pay growth of 6% exceeded the 5.5% August expectation; unemployment
+was 3.6%, but rising inactivity helps explain tightness despite slowing employment growth.
+Distinguish headline energy-driven inflation from underlying price pressure.
+Gas and oil prices, supply-chain indicators and sterling inform imported costs; the guarantee
+changes the link from wholesale prices to CPI. GDP, PMIs, consumer spending and Agents’
+contacts assess demand. Mortgage rates and credit availability reveal transmission. Inflation
+expectations across horizons indicate anchoring, while gilt yields and market-implied policy paths
+capture financial conditions, not necessarily pure expectations. Fiscal announcements are essential
+for reassessing demand and supply. (Paras 10–30, 32–40.)
+
+Q6. What were the decisive factors behind the MPC’s policy decisions,
+rather than the available alternatives?
+All members agreed tightening was warranted. Five voted for a 50bp increase to 2.25%, three
+preferred 75bp to 2.5%, and one preferred 25bp to 2%. The majority emphasised tight labour
+markets, above-target domestic wage and price growth and stronger demand relative to supply
+under the guarantee. The larger-increase group stressed persistent inflation and elevated
+expectations, arguing faster tightening could avoid a longer costly cycle. The smaller-increase
+member emphasised weakening activity and declining second-round risks, while acknowledging
+fiscal demand pressures.
+All members also agreed to reduce gilt holdings by £80bn over twelve months to £758bn through
+maturities and sales, judging conditions appropriate. The decision was not driven simply by market
+pricing; the November round would assess forthcoming fiscal news. (Paras 39–49.)
+
+
+
+Q7. Explain the distinction between first- and second-round inflationary
+effects in the context of this report. Why is this distinction important for
+monetary policy?
+First-round effects include the direct rise in household energy prices and imported input costs after
+the external energy shock and sterling depreciation. These increase headline CPI and squeeze real
+incomes. The guarantee reduces the direct measured energy-price increase.
+Second-round effects arise when workers seek compensation for lost purchasing power, firms pass
+higher wages and costs into prices, and expectations influence repeated wage and price decisions.
+The minutes report stronger pay and services inflation, but the smaller-increase member questioned
+whether some services surprises reflected persistent effects rather than energy or base effects. The
+guarantee could reduce second-round risks by lowering the peak, yet support demand and therefore
+medium-term inflation. Monetary policy should respond to persistence rather than mechanically
+offset every temporary relative-price shock. (Paras 22–30, 35–43.)
+
+Q8. Identify the principal economic shocks described in the report.
+Distinguish their effects on aggregate demand, aggregate supply, output
+and inflation.
+The adverse energy supply shock raises production costs and reduces real household income,
+depressing output while raising inflation. Labour inactivity reduces effective labour supply, increasing
+wage pressure for a given demand level. Supply-chain easing works in the opposite direction.
+Sterling depreciation raises imported costs and may support net exports, though the net output
+effect is uncertain.
+Weak global activity, falling real incomes and tighter financial conditions reduce aggregate demand,
+tending to lower output and inflation. The guarantee partly offsets the income squeeze and supports
+demand relative to the previous forecast while directly lowering measured CPI. The fiscal
+announcement still to come cannot be treated as known. These interacting shocks explain why weak
+GDP does not necessarily imply low inflation: supply may be contracting too. (Paras 2–9, 15–30,
+32–38; analytical classification.)
+
+Q9. Explain the roles of the different monetary, fiscal and financial
+stability instruments discussed in the report. How do they complement
+or potentially conflict with one another?
+Bank Rate is the primary instrument for restraining demand and anchoring inflation expectations. QT
+reduces the stock of purchased gilts through maturities and sales, potentially raising term premia.
+The planned short-term repo facility supplies reserves as needed to keep market rates near Bank
+Rate, allowing balance-sheet reduction to be separated from operational rate control. The FPC has
+a role in assessing financial stability if changes to QT are considered.
+The Energy Price Guarantee and business support reduce immediate energy costs and protect
+purchasing power. Lower measured inflation can reduce second-round pressures, complementing
+monetary policy, but stronger demand relative to the August forecast may require greater restraint
+later. Fiscal support does not eliminate the real resource cost of expensive energy. The forthcoming
+Growth Plan is not yet known. (Paras 23–24, 32–46, 54; inference on channels.)
+
+
+
+Q10. What would likely have happened to the economy in the absence of
+the policy interventions described? Distinguish short-term and
+medium-term consequences.
+Without the energy guarantee, near-term CPI would be materially higher and household real
+incomes lower; the minutes estimate early-2023 inflation more than five percentage points lower with
+intervention than without it at then-current gas prices. Consumption and output would likely be
+weaker without support, but prolonged high headline inflation could increase wage and price
+persistence.
+Without monetary tightening, demand would be less restrained and the risk of persistent domestic
+inflation and unanchored expectations greater, potentially requiring more costly tightening later.
+Conversely, near-term activity and borrowers’ cashflows might be stronger. Removing QT alone is a
+distinct counterfactual affecting longer-term financial conditions. The combined no-intervention
+outcome is ambiguous for medium-term inflation because weaker fiscal demand and weaker
+monetary restraint oppose one another. No precise combined forecast is available. (Paras 24,
+33–44; inference.)
+
+Q11. What are the strongest economic arguments for and against the
+policy decisions taken? Distinguish documented MPC views from your
+own analytical inferences.
+The documented majority case for 50bp was strong domestic inflation and labour tightness,
+alongside fiscal support to demand. The 75bp group argued that faster tightening could reduce
+persistence and avoid a longer costly cycle. The 25bp member emphasised weakening activity and
+potentially transitory services-price surprises, while recognising fiscal upside risks. All agreed on the
+direction of policy and QT.
+Analytically, faster tightening provides insurance against expectations becoming unanchored, but
+risks excessive contraction given delayed mortgage refinancing and an adverse supply shock.
+Slower tightening allows time to observe transmission but risks allowing wage-price persistence to
+become entrenched. QT can reinforce restraint but requires orderly markets; the FPC’s role and
+repo facility help manage operational risks. The optimal choice depends on the uncertain
+persistence of inflation and the future fiscal stance, not on hindsight. (Paras 17, 39–49, 54.)
+
+Q12. What new economic evidence would justify a change in the current
+monetary policy stance? Explain why each indicator would matter and
+the direction of the likely policy response.
+Stronger services inflation, wage settlements inconsistent with target inflation given productivity,
+persistent labour inactivity and rising longer-term expectations would support more forceful
+tightening. Stronger fiscal demand or sterling depreciation that feeds persistent inflation would
+reinforce that case. Conversely, falling vacancies, moderating wages and services prices, anchored
+expectations and a sustained demand slowdown would justify smaller increases or eventually
+easing.
+Monitor mortgage refinancing and credit conditions to assess whether earlier tightening is already
+producing substantial restraint. Gas prices and the guarantee matter for headline inflation, but
+temporary energy-price changes alone should not dictate Bank Rate. The forthcoming fiscal plan
+
+
+
+requires a full demand-and-supply assessment. Market dysfunction could justify separate liquidity
+measures or reconsideration of QT under the stated high bar, without automatically changing the
+inflation stance. (Paras 17, 22–30, 40–46, 54; conditional inference.)
+
+Q13. Assume that, immediately following the MPC meeting described in
+this report, there is a substantial and unexpected deterioration in the
+outlook for UK government finances. How might this affect government
+bond yields, sterling, inflation, economic growth, private sector
+investment and the appropriate stance of monetary policy? Distinguish
+between short- and medium-term effects. Explain how your assessment
+would depend on the underlying cause of the fiscal deterioration, and
+identify any additional information you would require to reach a more
+definitive conclusion.
+The report records rising yields, sterling depreciation and high inflation, but does not establish the
+government’s debt sustainability baseline. Assume a new shock after the meeting, without using
+subsequent events. A recession-induced deficit could weaken demand and investment, lower
+expected policy rates and possibly gilt yields; sterling may weaken, but disinflationary demand
+effects could dominate. An unfunded demand stimulus could instead raise expected Bank Rate and
+yields, support near-term activity and increase inflation pressure against constrained supply.
+Productive investment spending could improve supply later.
+A loss of fiscal credibility could raise gilt risk premia independently of expected Bank Rate and
+weaken sterling. Higher import costs would raise inflation while higher financing costs and
+uncertainty depress private investment and growth. Medium-term debt service and possible
+consolidation could further weaken demand; persistent expectations or supply damage could offset
+disinflation. Given already high inflation, the MPC might need to maintain or increase restraint if
+expectations deteriorate, but a severe demand contraction could warrant a different response.
+Targeted liquidity support could address market dysfunction separately from the inflation stance; QT
+changes would require the stated high bar.
+Need the fiscal shock’s size, composition and permanence, debt maturity/indexation, financing
+schedule, interest-growth differential, fiscal response, gilt auction and liquidity data, yield
+decomposition, sterling, credit spreads and expectations. No unconditional rate or exchange-rate
+prediction is justified. (Paras 10–17, 32–46, 54; hypothetical inference.)
+
+
+
+
